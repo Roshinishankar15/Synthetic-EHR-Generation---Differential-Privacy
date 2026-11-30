@@ -1,0 +1,2 @@
+target_epsilon,achieved_epsilon,delta,k,achieved_k,age_bin_width,real_records,synthetic_records,correlation_difference,disease_priority_weighting,priority_diagnoses
+5.0,4.9953619881648095,1e-05,5,5,5,53346,500,0.22813587394228227,True,"Alcoholism, Cardiac Arrest, Miscarriage in first trimester"
